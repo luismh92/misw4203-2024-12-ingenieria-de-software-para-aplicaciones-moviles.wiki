@@ -4,12 +4,5 @@ Visión del Proyecto
  * [Sprint 2 ]()
  * [Sprint 3 ]()
 
-Requerimientos
- * [HU01]()
- * [HU02]()
- * [HU03]()
- * [HU04]()
- * [HU05]()
- * [HU06]()
- * [HU07]()
- * [HU08]()
+Historias de Usuario
+* [Listado de historias de usuario](Listado-de-historias-de-usuario)
