@@ -4,10 +4,10 @@
 
 | Nombre                         | Correo                     |
 | ------------------------------ | -------------------------- |
-| [Luis Alberto Mendoza Hernandez](https://github.com/luismh92) | l.mendozah@uniandes.edu.co - SM |
-| [Brayan Camilo Castro Sanchez](https://github.com/CamiloCastro-MISO)  | bc.castro@uniandes.edu.co - DevOps  |
-| [Hernan David Martinez Dominguez](https://github.com/Hernan-martinezd)   | hd.martinezd1@uniandes.edu.co - Desarollador |
-| [Juan Manuel Bermudez Vasquez](https://github.com/juanmabermudez)    | jm.bermudezv1@uniandes.edu.co - Desarollador |
+| [Luis Alberto Mendoza Hernandez](https://github.com/luismh92) | l.mendozah@uniandes.edu.co |
+| [Brayan Camilo Castro Sanchez](https://github.com/CamiloCastro-MISO)  | bc.castro@uniandes.edu.co |
+| [Hernan David Martinez Dominguez](https://github.com/Hernan-martinezd)   | hd.martinezd1@uniandes.edu.co |
+| [Camilo Peña](https://github.com/camilo2307)    | cc.pena2@uniandes.edu.co |
 
 ## Flujo de Trabajo Gitlab Flow
 
