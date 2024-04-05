@@ -9,7 +9,7 @@
 | [Hernan David Martinez Dominguez](https://github.com/Hernan-martinezd)   | hd.martinezd1@uniandes.edu.co |
 | [Camilo Peña](https://github.com/camilo2307)    | cc.pena2@uniandes.edu.co |
 
-## Flujo de Trabajo Gitlab Flow
+## Flujo de Trabajo Git Flow
 
 ### Ramas
 | Nombre rama | Propósito |
