@@ -10,12 +10,12 @@ Código | Nombre | Descripción | Responsable
 [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | Luis Alberto Mendoza Hernandez
 [HU08](HU08) | Asociar tracks con un àlbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | Luis Alberto Mendoza Hernandez
 [HU09] | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. | Luis Alberto Mendoza Hernandez
-[HU10] | Agregar artistas favoritos | La empresa SoftOne, quiere que el entrenador pueda borrar los ejercicios si nuca se ha usado en el entrenamiento de una persona para modificar o corregir informacion. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | Luis Alberto Mendoza Hernandez
-[HU11] | Agregar álbum a coleccionista | La empresa SoftOne, quiere que el entrenador pueda listar todos los ejercicios que una persona a entrenado, para encontrarlos facilmente , Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | Luis Alberto Mendoza Hernandez
-[HU12] | Agregar músicos a una banda | La empresa SoftOne, quiere que el entrenador pueda agregar ejercicios entrenados por una persona, para recordarlos failmente. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | Luis Alberto Mendoza Hernandez
-[HU13] | Crear premios | La empresa SoftOne, quiere que el entrenador pueda modificar los ejercicios entrenados por una persona, para actualizar o corregir informacion. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | Luis Alberto Mendoza Hernandez
-[HU14] | Agregar un premio a un artista | La empresa SoftOne, quiere que el entrenador pueda borrar los ejercicios entrenados por una persona, para actualizar o corregir informacion. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | Luis Alberto Mendoza Hernandez
-[HU15] | Agregar un álbum a un artista | La empresa SoftOne, quiere que el entrenador pueda generar un reporte a la persona por cada fecha en la que se ha entrenado, para conocer el indice de masa corporal en esa fecha y en la categoria que se encuentra. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | Luis Alberto Mendoza Hernandez
+[HU10] | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | Luis Alberto Mendoza Hernandez
+[HU11] | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo | Luis Alberto Mendoza Hernandez
+[HU12] | Agregar músicos a una banda | Como coleccionista quiero agregar músicos a una banda para actualizar su información | Luis Alberto Mendoza Hernandez
+[HU13] | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas. | Luis Alberto Mendoza Hernandez
+[HU14] | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información | Luis Alberto Mendoza Hernandez
+[HU15] | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información | Luis Alberto Mendoza Hernandez
 
 
 
