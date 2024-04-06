@@ -8,7 +8,7 @@ Código | Nombre | Descripción | Responsable
 [HU05](HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. | Brayan Camilo Castro Sanchez
 [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Brayan Camilo Castro Sanchez
 [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | Luis Alberto Mendoza Hernandez
-[HU08](HU08) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | Luis Alberto Mendoza Hernandez
+[HU08](HU08) | Asociar tracks con un àlbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | Luis Alberto Mendoza Hernandez
 [HU09] | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. | Luis Alberto Mendoza Hernandez
 [HU10] | Agregar artistas favoritos | La empresa SoftOne, quiere que el entrenador pueda borrar los ejercicios si nuca se ha usado en el entrenamiento de una persona para modificar o corregir informacion. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | Luis Alberto Mendoza Hernandez
 [HU11] | Agregar álbum a coleccionista | La empresa SoftOne, quiere que el entrenador pueda listar todos los ejercicios que una persona a entrenado, para encontrarlos facilmente , Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | Luis Alberto Mendoza Hernandez
