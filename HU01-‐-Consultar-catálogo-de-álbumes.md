@@ -2,5 +2,4 @@ HU01 - Consultar catálogo de álbumes
 
 | Descripción |
 |--|
-| Como usuario visitante quiero navegar el catálogo de los álbumes
-para escoger los que más me interesan |
+| Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
