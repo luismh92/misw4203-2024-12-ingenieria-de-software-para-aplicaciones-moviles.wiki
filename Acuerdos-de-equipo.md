@@ -15,6 +15,6 @@
 
 |Metodología de trabajo:|
 |---|
-|- Scrum con reuniones para el sprint planning y retrospectiva los lunes a las 10 pm, y alternativamente los miércoles. Las reuniones serán llevadas de manera virtual por Slack.|
+|- Scrum con reuniones para el sprint planning y retrospectiva los lunes a las 10 pm, y alternativamente los miércoles. Las reuniones serán llevadas de manera virtual por Slack o zoom.|
 |- GitFlow como convención de nombrado de ramas y manejo del repositorio.|
 |- Kanban como herramienta de visualización y gestión de tareas, utilizando GitHub Projects.|
