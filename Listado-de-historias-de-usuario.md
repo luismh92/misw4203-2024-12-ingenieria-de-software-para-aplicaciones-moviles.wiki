@@ -3,11 +3,11 @@ Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
 [HU00](HU00) | Pagina Login | Como usuario de la aplicación quiero poder tener una pagina de login para escoger el tipo de usuario de interactúa con la aplicación.. | Christian Camilo Peña Florez
 [HU01](HU01) | Consultar Catálogo de àlbumes | Como usuario visitante quiero navegar el catalago de los álbumes para escoger los que mas me interesan.. | Brayan Camilo Castro Sanchez
-[HU02](HU02) | Consultar la informacion detallada de un album | Como usuario visitante quiero ver el detalle de un álbum para ampliar la informacion sobre él. | Brayan Camilo Castro Sanchez
+[HU02](HU02) | Consultar la informacion detallada de un album | Como usuario visitante quiero ver el detalle de un álbum para ampliar la informacion sobre él. | Hernan David Martinez Dominguez
 [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que mas me interesan. | Brayan Camilo Castro Sanchez
 [HU04](HU04) | Consultar la información detallada de un ártista | Como usuario visitante quiero ver el detalle de un artista para ampliar la informacion sobre el. | Christian Camilo Peña Florez
 [HU05](HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. | Brayan Camilo Castro Sanchez
-[HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Brayan Camilo Castro Sanchez
+[HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Hernan David Martinez Dominguez
 [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | Luis Alberto Mendoza Hernandez
 [HU08](HU08) | Asociar tracks con un àlbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | Christian Camilo Peña Florez
 [HU09] | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. | Luis Alberto Mendoza Hernandez
