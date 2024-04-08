@@ -6,6 +6,7 @@ Visión del Proyecto
  * [Sprint 1 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP0)
  * [Sprint 2 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP1)
  * [Sprint 3 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP2)
+ * [Milestones](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/milestones)
 
 Historias de Usuario
 * [Listado de historias de usuario](Listado-de-historias-de-usuario)
