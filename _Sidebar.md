@@ -3,7 +3,7 @@ Visión del Proyecto
    * [Backlog](https://github.com/users/luismh92/projects/1/views/1)
    * [Prototipo UI](https://www.figma.com/file/jqr0b4AdgI8iT6bmDxfWCr/Untitled?type=design&node-id=0%3A1&mode=design&t=DhA23VK6cP6COJFG-1) 
    * [Acuerdos de equipo](Acuerdos-de-equipo)
- * [Sprint 1 ]()
+ * [Sprint 1 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP0)
  * [Sprint 2 ]()
  * [Sprint 3 ]()
 
