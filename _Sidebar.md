@@ -1,6 +1,6 @@
 Visión del Proyecto
  * Inception
-  * [Prototipo UI]()
+   * [Prototipo UI]()
  * [Sprint 1 ]()
  * [Sprint 2 ]()
  * [Sprint 3 ]()
