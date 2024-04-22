@@ -15,3 +15,6 @@ Video
 * [Registro de equipo y acuerdos - Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EdODxd5hV2JIpYYJsg1kjSYBeLHekZ08rurFp-fyjVmcvQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gHZ2fR)
 
 * [Video reunión - Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EZ2NtZpoKCJLs2mttA7igCwBoahHDrD1_prgRKJU--tkJg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5H54KG)
+
+Apk
+* [Semana 3](https://uniandes-my.sharepoint.com/:u:/g/personal/l_mendozah_uniandes_edu_co/ETfU3mn0CPZHtdL2lUy1FlEBdmJHQJ4-2TullQgnognojw?e=CaP7Wi)
