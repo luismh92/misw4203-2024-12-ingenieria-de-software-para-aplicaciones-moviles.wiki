@@ -26,3 +26,15 @@ Semana 3
 
 Semana 4
 * [Video reunión]()
+
+Semana 5
+* [Video reunión]()
+
+Semana 6
+* [Video reunión]()
+
+Semana 7
+* [Video reunión]()
+
+Semana 8
+* [Video reunión]()
