@@ -16,9 +16,13 @@ Video
 
 * [Video reunión - Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EZ2NtZpoKCJLs2mttA7igCwBoahHDrD1_prgRKJU--tkJg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5H54KG)
 
-* [Video reunión - Semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/Ef-m0O-pr3ZJpoUUU64N3f0BeFYJPj4n-XGOQpVlb7l1Zw)
 
-* [Video reunión - Semana 4]()
+
+
 
 Semana 3
 * [Semana 3](https://uniandes-my.sharepoint.com/:f:/g/personal/l_mendozah_uniandes_edu_co/EsZNolbkuS9BmRdO2GxmVTQBFM_HriHyKucjihJ2bK_FQg?e=TAgIKi)
+* [Video reunión](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/Ef-m0O-pr3ZJpoUUU64N3f0BeFYJPj4n-XGOQpVlb7l1Zw)
+
+Semana 4
+* [Video reunión]()
