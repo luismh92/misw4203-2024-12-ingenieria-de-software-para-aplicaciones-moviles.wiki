@@ -24,7 +24,7 @@ Semana 3
 * [Semana 3](https://uniandes-my.sharepoint.com/:f:/g/personal/l_mendozah_uniandes_edu_co/EsZNolbkuS9BmRdO2GxmVTQBFM_HriHyKucjihJ2bK_FQg?e=TAgIKi)
 * [Apk](https://uniandes-my.sharepoint.com/:u:/g/personal/l_mendozah_uniandes_edu_co/ETfU3mn0CPZHtdL2lUy1FlEBdmJHQJ4-2TullQgnognojw?e=XgyJFz)
 * [Video reunión](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/Ef-m0O-pr3ZJpoUUU64N3f0BeFYJPj4n-XGOQpVlb7l1Zw)
-* [estrategia de prueba](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EUJGyCXb74tNgVM9tEYOgr8BQUCvjaNmu5cnxGzK4anGqg?e=c6aXxN)
+* [Estrategia de prueba](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EUJGyCXb74tNgVM9tEYOgr8BQUCvjaNmu5cnxGzK4anGqg?e=c6aXxN)
 * [Retrospectiva](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/EbnaQ4SXWqJCj0zn_FTPg40BMQUJ9zbzuPgBGXhEHZ977g?e=lmY3v8)
 
 
