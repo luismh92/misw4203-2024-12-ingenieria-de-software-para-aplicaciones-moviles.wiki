@@ -12,7 +12,7 @@ Visión del Proyecto
       * [Estrategia de prueba](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EUJGyCXb74tNgVM9tEYOgr8BQUCvjaNmu5cnxGzK4anGqg?e=c6aXxN)
       * [Retrospectiva](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/EbnaQ4SXWqJCj0zn_FTPg40BMQUJ9zbzuPgBGXhEHZ977g?e=lmY3v8)
    
-   * [Semana 4]()
+   * [Semana 4](https://uniandes-my.sharepoint.com/:f:/g/personal/l_mendozah_uniandes_edu_co/EhpLcr7o7oRDk5gbWB1jE6QBV5cfHIW1uQsQeaoRA0Ufow?e=4cSJiu)
        * [Apk]()
       * [Video reunión]()
       * [Estrategia de prueba]()
