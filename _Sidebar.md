@@ -13,7 +13,9 @@ Visión del Proyecto
       * [Retrospectiva](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/EbnaQ4SXWqJCj0zn_FTPg40BMQUJ9zbzuPgBGXhEHZ977g?e=lmY3v8)
 -----------
  * [Sprint 2 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP1)
+-----------
  * [Sprint 3 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP2)
+-----------
  * [Milestones](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/milestones)
 
 Historias de Usuario
@@ -32,17 +34,4 @@ Video
 
 
 
-Semana 4
-* [Video reunión]()
 
-Semana 5
-* [Video reunión]()
-
-Semana 6
-* [Video reunión]()
-
-Semana 7
-* [Video reunión]()
-
-Semana 8
-* [Video reunión]()
