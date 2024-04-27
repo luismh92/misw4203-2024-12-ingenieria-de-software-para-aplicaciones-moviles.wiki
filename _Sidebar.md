@@ -12,8 +12,8 @@ Visión del Proyecto
       * [Estrategia de prueba](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EUJGyCXb74tNgVM9tEYOgr8BQUCvjaNmu5cnxGzK4anGqg?e=c6aXxN)
       * [Retrospectiva](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/EbnaQ4SXWqJCj0zn_FTPg40BMQUJ9zbzuPgBGXhEHZ977g?e=lmY3v8)
    
-  *[Semana 4]()
-     * [Video reunión]
+   *[Semana 4]()
+      * [Video reunión]
 -----------
  * [Sprint 2 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP1)
 -----------
