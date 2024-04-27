@@ -14,7 +14,7 @@ Visión del Proyecto
    
    * [Semana 4](https://uniandes-my.sharepoint.com/:f:/g/personal/l_mendozah_uniandes_edu_co/EhpLcr7o7oRDk5gbWB1jE6QBV5cfHIW1uQsQeaoRA0Ufow?e=4cSJiu)
       * [Apk]()
-      * [Instalación Apk](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles)
+      * [Instalación Apk](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Instalaci%C3%B3n-Apk)
       * [Video reunión]()
       * [Estrategia de prueba]()
       * [Retrospectiva fish]()
