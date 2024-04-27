@@ -13,7 +13,11 @@ Visión del Proyecto
       * [Retrospectiva](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/EbnaQ4SXWqJCj0zn_FTPg40BMQUJ9zbzuPgBGXhEHZ977g?e=lmY3v8)
    
    * [Semana 4]()
-      * [Video reunión]
+       * [Apk]()
+      * [Video reunión]()
+      * [Estrategia de prueba]()
+      * [Retrospectiva fish]()
+      * [Diagrama de arquitectura]()
 -----------
  * [Sprint 2 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP1)
 -----------
