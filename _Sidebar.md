@@ -15,7 +15,7 @@ Visión del Proyecto
    * [Semana 4](https://uniandes-my.sharepoint.com/:f:/g/personal/l_mendozah_uniandes_edu_co/EhpLcr7o7oRDk5gbWB1jE6QBV5cfHIW1uQsQeaoRA0Ufow?e=4cSJiu)
       * [Apk]()
       * [Instalación Apk](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Instalaci%C3%B3n-Apk)
-      * [Video reunión]()
+      * [Video reunión](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EVmd_VtCVUBKsEBXKsbGNa0Bh8KJEjxhxw1cy6gHfX9Swg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XlOAqJ)
       * [Estrategia de prueba]()
       * [Retrospectiva fish](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/ERKyQ1vJsxBFouLMYy4aq1QB3Hlw66c4e9ICwOiLzkPiVg?e=WlJFF6)
       * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EVncROKJNDZOgXD-0ivaOXUBge2bczQo7R4rcPTXuuEXPg?e=q6fnlq)
