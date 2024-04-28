@@ -17,7 +17,7 @@ Visión del Proyecto
       * [Instalación Apk](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Instalaci%C3%B3n-Apk)
       * [Video reunión]()
       * [Estrategia de prueba]()
-      * [Retrospectiva fish]()
+      * [Retrospectiva fish](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/ERKyQ1vJsxBFouLMYy4aq1QB3Hlw66c4e9ICwOiLzkPiVg?e=WlJFF6)
       * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EVncROKJNDZOgXD-0ivaOXUBge2bczQo7R4rcPTXuuEXPg?e=q6fnlq)
 -----------
  * [Sprint 2 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP1)
