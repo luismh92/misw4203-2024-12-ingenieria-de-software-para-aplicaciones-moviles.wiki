@@ -18,7 +18,7 @@ Visión del Proyecto
       * [Video reunión]()
       * [Estrategia de prueba]()
       * [Retrospectiva fish]()
-      * [Diagrama de arquitectura]()
+      * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EVncROKJNDZOgXD-0ivaOXUBge2bczQo7R4rcPTXuuEXPg?e=q6fnlq)
 -----------
  * [Sprint 2 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP1)
 -----------
