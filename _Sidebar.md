@@ -18,7 +18,7 @@ Visión del Proyecto
       * [Video reunión](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EVmd_VtCVUBKsEBXKsbGNa0Bh8KJEjxhxw1cy6gHfX9Swg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XlOAqJ)
       * [Estrategia de prueba](Estrategia-de-pruebas-semana-4)
       * [Retrospectiva fish](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/ERKyQ1vJsxBFouLMYy4aq1QB3Hlw66c4e9ICwOiLzkPiVg?e=WlJFF6)
-      * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/personal/l_mendozah_uniandes_edu_co/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dm%C3%B3viles%2Fweek%204%2FDocumento%20de%20arquitectura%2Epdf&parent=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dm%C3%B3viles%2Fweek%204)
+      * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EbPyvgDggGVFp8dmR8iaCK8BZrjE9sx3rrG66fXY5qb6aQ)
       * [Resultados de pruebas - documento](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/ETI7kKVzK-9ItAEZV1FPpEIBWlJ9uPHIlxSYp_VpDo85fQ?e=pLfRgr)
       * [Resultados de pruebas - video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EVsiYvueLbNGvenmgQY-wgoB3TzOfvPkNLXUdUgmSwVb-g)
 -----------
