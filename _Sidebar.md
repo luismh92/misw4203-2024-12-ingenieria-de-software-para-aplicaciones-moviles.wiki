@@ -13,7 +13,7 @@ Visión del Proyecto
       * [Retrospectiva](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/EbnaQ4SXWqJCj0zn_FTPg40BMQUJ9zbzuPgBGXhEHZ977g?e=lmY3v8)
    
    * [Semana 4](https://uniandes-my.sharepoint.com/:u:/g/personal/l_mendozah_uniandes_edu_co/EY2GbjEnhQJJsoyjKQgVR88BOUj8vkLaG6U6UnlAfPJy1g?e=3ogqdY)
-      * [Apk](https://uniandes-my.sharepoint.com/:u:/g/personal/l_mendozah_uniandes_edu_co/EY2GbjEnhQJJsoyjKQgVR88BOUj8vkLaG6U6UnlAfPJy1g?e=3ogqdY)
+      * [Apk](https://uniandes-my.sharepoint.com/:u:/g/personal/l_mendozah_uniandes_edu_co/EXcyWH4LsSdGmbxnhdUUYugBcjrjNW0LxsZ4Qft8drXzPg?e=tYdLu8)
       * [Instalación Apk](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Instalaci%C3%B3n-Apk)
       * [Video reunión](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EVmd_VtCVUBKsEBXKsbGNa0Bh8KJEjxhxw1cy6gHfX9Swg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XlOAqJ)
       * [Estrategia de prueba]()
