@@ -20,6 +20,7 @@ Visión del Proyecto
       * [Retrospectiva fish](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/ERKyQ1vJsxBFouLMYy4aq1QB3Hlw66c4e9ICwOiLzkPiVg?e=WlJFF6)
       * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/personal/l_mendozah_uniandes_edu_co/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dm%C3%B3viles%2Fweek%204%2FDocumento%20de%20arquitectura%2Epdf&parent=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dm%C3%B3viles%2Fweek%204)
       * [Resultados de pruebas - documento](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/ETI7kKVzK-9ItAEZV1FPpEIBWlJ9uPHIlxSYp_VpDo85fQ?e=pLfRgr)
+      * [Resultados de pruebas - video](https://uniandes-my.sharepoint.com/personal/l_mendozah_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dm%C3%B3viles%2Fweek%204%2Fvideo%2Dpruebas%2Dsemana%2D4%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 -----------
  * [Sprint 2 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP1)
 -----------
