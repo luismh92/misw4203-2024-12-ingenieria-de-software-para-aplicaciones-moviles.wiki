@@ -1,10 +1,10 @@
 Documento de arquitectura 
 Grupo 12 
  
-Camilo Castro 
-Luis Alberto Mendoza 
-Camilo Peña 
-Hernán Martínez
+* Camilo Castro, 
+* Luis Alberto Mendoza 
+* Camilo Peña 
+* Hernán Martínez
 
 Modelo de Datos: 
 
