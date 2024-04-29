@@ -20,7 +20,7 @@ Visión del Proyecto
       * [Retrospectiva fish](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/ERKyQ1vJsxBFouLMYy4aq1QB3Hlw66c4e9ICwOiLzkPiVg?e=WlJFF6)
       * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EVg01M0mqYVLmkZoDjE30F0Bw_74SqQs8tUzDPORsqAusw?e=WvYKtF)
       * [Resultados de pruebas - video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EVsiYvueLbNGvenmgQY-wgoB3TzOfvPkNLXUdUgmSwVb-g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jFii6G)
-      * [Resultados de pruebas - documento]()
+      * [Resultados de pruebas - documento](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/ETI7kKVzK-9ItAEZV1FPpEIBWlJ9uPHIlxSYp_VpDo85fQ?e=pLfRgr)
 -----------
  * [Sprint 2 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP1)
 -----------
