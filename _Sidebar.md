@@ -9,7 +9,7 @@ Visión del Proyecto
     * [Semana 3](https://uniandes-my.sharepoint.com/:f:/g/personal/l_mendozah_uniandes_edu_co/EsZNolbkuS9BmRdO2GxmVTQBFM_HriHyKucjihJ2bK_FQg?e=TAgIKi)
       * [Apk](https://uniandes-my.sharepoint.com/:u:/g/personal/l_mendozah_uniandes_edu_co/ETfU3mn0CPZHtdL2lUy1FlEBdmJHQJ4-2TullQgnognojw?e=XgyJFz)
       * [Video reunión](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/Ef-m0O-pr3ZJpoUUU64N3f0BeFYJPj4n-XGOQpVlb7l1Zw)
-      * [Estrategia de prueba](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EbR2r893t-NOofcRISQk2GIBgDEO3MhZiJGJOmkeQFETMQ?e=E05U5N)
+      * [Estrategia de prueba](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EbR2r893t-NOofcRISQk2GIBgDEO3MhZiJGJOmkeQFETMQ)
       * [Retrospectiva](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/EbnaQ4SXWqJCj0zn_FTPg40BMQUJ9zbzuPgBGXhEHZ977g?e=lmY3v8)
    
    * [Semana 4](https://uniandes-my.sharepoint.com/:u:/g/personal/l_mendozah_uniandes_edu_co/EY2GbjEnhQJJsoyjKQgVR88BOUj8vkLaG6U6UnlAfPJy1g?e=3ogqdY)
