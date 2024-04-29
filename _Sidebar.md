@@ -18,7 +18,7 @@ Visión del Proyecto
       * [Video reunión](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EVmd_VtCVUBKsEBXKsbGNa0Bh8KJEjxhxw1cy6gHfX9Swg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XlOAqJ)
       * [Estrategia de prueba]()
       * [Retrospectiva fish](https://uniandes-my.sharepoint.com/:p:/g/personal/l_mendozah_uniandes_edu_co/ERKyQ1vJsxBFouLMYy4aq1QB3Hlw66c4e9ICwOiLzkPiVg?e=WlJFF6)
-      * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EVg01M0mqYVLmkZoDjE30F0Bw_74SqQs8tUzDPORsqAusw?e=WvYKtF)
+      * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EbPyvgDggGVFp8dmR8iaCK8BZrjE9sx3rrG66fXY5qb6aQ?e=1Vrv0l)
       * [Resultados de pruebas - video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EVsiYvueLbNGvenmgQY-wgoB3TzOfvPkNLXUdUgmSwVb-g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=jFii6G)
       * [Resultados de pruebas - documento](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/ETI7kKVzK-9ItAEZV1FPpEIBWlJ9uPHIlxSYp_VpDo85fQ?e=pLfRgr)
 -----------
