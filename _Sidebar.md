@@ -33,7 +33,7 @@ Visión del Proyecto
        * [Grafica Velocidad](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Grafica_Velocidad)
        * [Estrategia de prueba](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Estrategia-de-pruebas-semana-6)
        * [Resultado Perfilamiento](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Resultado-perfilamiento)
-       * [Resultados de pruebas - video](https://uniandes-my.sharepoint.com/personal/l_mendozah_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmóviles%2Fweek%206%2FPruebas%202%20%2D%20Semana%206%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E96049cf6%2D7bec%2D455e%2Db5d9%2D67a9e3b819e3)
+       * [Resultados de pruebas - video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EfzdkIfNf8pAqCsnRP9fU9EBQLMZtcZSR2YvyQ4X8GE3BQ)
        * [Resultados de pruebas - documento](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EbYWwXUCgotMqJJ4wu27rYcBM65tddCbQSvFYpzVrw5W4A)
 
 -----------
