@@ -71,4 +71,4 @@ Distribución de esfuerzo
 
 Para esta entrega se estima en esfuerzo pruebas de sistema, donde se identifica los diferentes componentes de la aplicación, pasando por el login, la paginación por las diferentes pestañas, el listado de artistas y el listado de álbumes
 
-<img width="869" alt="Captura de pantalla 2024-04-28 a la(s) 11 40 19 p  m" src="https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/assets/143357035/b536e8b4-4df5-4f76-83a6-2a951da68982">
+![Captura de pantalla 2024-05-12 a la(s) 10 57 40 p  m](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/assets/143357035/98aa75da-c0f8-4d26-9b4b-e243a06ad217)
