@@ -57,7 +57,7 @@ El objetivo principal del plan de pruebas es garantizar que la aplicación móvi
 Duración de la iteración de pruebas:
 La iteración de las pruebas comienza en el día 1 de la semana 3, donde los tester realizaran pruebas manuales, adicional de pruebas automatizadas E2E,  dedicando  6  horas  semanales cada uno, distribuyéndose de la siguiente manera: 
 
-<img width="545" alt="Captura de pantalla 2024-04-28 a la(s) 11 30 12 p  m" src="https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/assets/143357035/2da0e7bb-118b-49b8-ada9-031dd39d6ccb">
+![Captura de pantalla 2024-05-12 a la(s) 11 01 56 p  m](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/assets/143357035/5782d8ab-2a8b-4564-9ec0-9e52a3f6c2db)
 
 
 TNT (Técnicas, Niveles y Tipos) de pruebas: 
