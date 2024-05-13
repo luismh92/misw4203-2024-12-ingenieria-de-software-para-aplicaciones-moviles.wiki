@@ -27,7 +27,6 @@ Visión del Proyecto
     * [Semana 6]
 
        * [MicroOptimizaciones](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/MicroOptimizaciones)
-
        * [Grafica Velocidad](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Grafica_Velocidad)
 
 -----------
