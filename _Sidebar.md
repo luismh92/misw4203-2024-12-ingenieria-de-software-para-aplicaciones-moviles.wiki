@@ -27,7 +27,7 @@ Visión del Proyecto
     * Semana 6
 
        * [Apk](https://uniandes-my.sharepoint.com/personal/l_mendozah_uniandes_edu_co/_layouts/15/onedrive.aspx?csf=1&web=1&e=sEzfJW&cid=7b24035c%2Def18%2D4921%2D8f22%2D54e753034d5c&FolderCTID=0x012000CF95627F8D14344CB4337762488EA11A&id=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmóviles%2Fweek%206%2Fapp%2Ddebug%2Eapk&parent=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmóviles%2Fweek%206)
-       * [Instalación Apk](https://uniandes-my.sharepoint.com/:u:/g/personal/l_mendozah_uniandes_edu_co/EXPrgkRENh1AoSLV1w_pA4gBpFbiiZmLlWGhblsBrOJfgQ)
+       * [Instalación Apk](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Instalación-Apk)
        * [Video reunión](https://uniandes-my.sharepoint.com/:v:/r/personal/l_mendozah_uniandes_edu_co/Documents/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-m%C3%B3viles/week%206/Video%20reuni%C3%B3n%20semana%206%20-%20m%C3%B3viles.mp4?csf=1&web=1&e=CIHFCV&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
        * [MicroOptimizaciones](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/MicroOptimizaciones)
        * [Grafica Velocidad](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Grafica_Velocidad)
