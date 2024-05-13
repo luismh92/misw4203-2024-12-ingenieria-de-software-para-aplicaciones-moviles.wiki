@@ -23,6 +23,9 @@ Visión del Proyecto
       * [Resultados de pruebas - video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EVsiYvueLbNGvenmgQY-wgoB3TzOfvPkNLXUdUgmSwVb-g)
 -----------
  * [Sprint 2 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP1)
+    * [Semana 6]
+       * [MicroOptimizaciones]()
+
 -----------
  * [Sprint 3 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP2)
 -----------
