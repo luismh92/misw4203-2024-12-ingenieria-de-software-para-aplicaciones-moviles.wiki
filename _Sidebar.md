@@ -24,7 +24,7 @@ Visión del Proyecto
 -----------
  * [Sprint 2 ](https://github.com/users/luismh92/projects/1/views/1?filterQuery=priority%3AP1)
 
-    * [Semana 6]
+    * Semana 6
 
        * [MicroOptimizaciones](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/MicroOptimizaciones)
        * [Grafica Velocidad](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Grafica_Velocidad)
