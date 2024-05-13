@@ -1,0 +1,4 @@
+
+A continuación se muestra los resultados del perfilamiento de la aplicación, donde se observa el rendimiento de la aplicación se ve que se encuentra bien renderizada la aplicación, tomando tiempos en cada clic tomando como tiempos de respuesta entre 46Ms y 456Ms, en el siguiente video se muestra como corre la aplicación con el profile que muestra la velocidad.
+
+https://uniandes-my.sharepoint.com/personal/l_mendozah_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dmóviles%2Fweek%206%2FTests%20%2D%20semana%206%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Efd9ec4d9%2Deddb%2D4b5d%2Dba1d%2D2f5f1a2355ed
