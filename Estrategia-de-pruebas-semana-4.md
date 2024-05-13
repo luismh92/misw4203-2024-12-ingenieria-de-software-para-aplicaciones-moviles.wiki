@@ -64,7 +64,8 @@ TNT (Técnicas, Niveles y Tipos) de pruebas:
 
 A   continuación,   se   describen   las   técnicas,   niveles y   tipos   de   pruebas propuestos para el desarrollo de la estrategia de pruebas. 
 
-<img width="586" alt="Captura de pantalla 2024-04-28 a la(s) 11 34 39 p  m" src="https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/assets/143357035/c13d32f5-2966-4290-a12c-2b3da34df83d">
+![Captura de pantalla 2024-05-12 a la(s) 10 46 09 p  m](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/assets/143357035/7d8be376-9829-433c-8d56-146742c6f26a)
+
 
 Distribución de esfuerzo
 
