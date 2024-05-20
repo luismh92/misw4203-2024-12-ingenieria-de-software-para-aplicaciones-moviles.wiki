@@ -41,9 +41,9 @@ Visión del Proyecto
     
     * Semana 7
 
-      * [Video reunión semana 7](https://uniandes-my.sharepoint.com/personal/l_mendozah_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dm%C3%B3viles%2Fweek%207%2FVideo%20semana%207%20%2D%20m%C3%B3viles%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E7924b660%2Dc869%2D40d2%2D872f%2D59f9d7a8404a)
+      * [Video reunión semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/ETSrhrH5JqhCv3v4oqGouPwBGxdJ2XKvJ7_pgbsZ0cMu3A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=yBXvHz)
 
-      * [Retrospectiva](https://uniandes-my.sharepoint.com/personal/l_mendozah_uniandes_edu_co/_layouts/15/onedrive.aspx?FolderCTID=0x012000CF95627F8D14344CB4337762488EA11A&id=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dm%C3%B3viles%2Fweek%207%2FRetrospectiva%203%20%2D%20Grupo%2012%2Epdf&parent=%2Fpersonal%2Fl%5Fmendozah%5Funiandes%5Fedu%5Fco%2FDocuments%2Fmisw4203%2D2024%2D12%2Dingenieria%2Dde%2Dsoftware%2Dpara%2Daplicaciones%2Dm%C3%B3viles%2Fweek%207)
+      * [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EQlirm8YGYBLqI3KWNlXMPQBPOkSJcaiOdy_Qbvs4L2n_g)
 -----------
  * [Milestones](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/milestones)
 
