@@ -50,6 +50,10 @@ Visión del Proyecto
        * [Estrategia de prueba]
        * [Grafica Velocidad]
        * [Diagrama de arquitectura]
+       * [reflexión de la estimación de la iteración 2]
+       * [MicroOptimizaciones]
+       * [Análisis de accesibilidad de la app]
+       
 
 -----------
  * [Milestones](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/milestones)
