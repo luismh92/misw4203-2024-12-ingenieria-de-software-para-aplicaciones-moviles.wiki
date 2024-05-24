@@ -48,6 +48,7 @@ Visión del Proyecto
     * Semana 8
        * [Video reunión semana 8]
        * [Estrategia de prueba]
+       * [Resultado Perfilamiento]
        * [Grafica Velocidad]
        * [Diagrama de arquitectura]
        * [reflexión de la estimación de la iteración 2]
