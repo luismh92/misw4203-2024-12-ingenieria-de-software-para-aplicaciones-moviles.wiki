@@ -44,6 +44,13 @@ Visión del Proyecto
       * [Video reunión semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/ETSrhrH5JqhCv3v4oqGouPwBGxdJ2XKvJ7_pgbsZ0cMu3A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=yBXvHz)
 
       * [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EQlirm8YGYBLqI3KWNlXMPQBPOkSJcaiOdy_Qbvs4L2n_g)
+
+    * Semana 8
+       * [Video reunión semana 8]
+       * [Estrategia de prueba]
+       * [Grafica Velocidad]
+       * [Diagrama de arquitectura]
+
 -----------
  * [Milestones](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/milestones)
 
