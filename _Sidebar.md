@@ -48,7 +48,7 @@ Visión del Proyecto
     * Semana 8
        * [Apk](https://uniandes-my.sharepoint.com/:u:/g/personal/l_mendozah_uniandes_edu_co/EfS35o22F6tKktHKypqomnUBPK5bQddzgVJE7tlHsukwmQ?e=AahWoq)
        * [Video reunión semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/ETb2gvNo5HtJpVRwVxyPGfEB52jTGIUYyPfF0i16uWoaZA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aBb8r2)
-       * [MicroOptimizaciones]
+       * [MicroOptimizaciones](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Microoptimizaciones-Semana-8)
        * [Grafica Velocidad](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad-semana-8)
        * [Estrategia de prueba](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Estrategia-de-pruebas-semana-8)
        * [Resultado Perfilamiento](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Resultado-perfilamiento-semana-8)
