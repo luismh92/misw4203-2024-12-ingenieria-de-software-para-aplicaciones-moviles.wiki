@@ -95,3 +95,10 @@ fun ArtistDetailScreen(artist: Artist, onDismissRequest: () -> Unit) {
 ```
 
 Con estas mejoras, el código debería ser más accesible y proporcionar una mejor experiencia de usuario, especialmente para aquellos con discapacidades visuales.
+
+App Scanner
+
+Luego de correr la aplicación nos sugiere cambios a nivel visual como se aprecia en la siguiente imagen
+
+![WhatsApp Image 2024-05-26 at 11 23 53 PM](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/assets/143357035/09160ef3-cb62-4136-b01f-8e82acbd3260)
+
