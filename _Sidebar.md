@@ -46,6 +46,7 @@ Visión del Proyecto
       * [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EQlirm8YGYBLqI3KWNlXMPQBPOkSJcaiOdy_Qbvs4L2n_g)
 
     * Semana 8
+       * [Apk]
        * [Video reunión semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/ETb2gvNo5HtJpVRwVxyPGfEB52jTGIUYyPfF0i16uWoaZA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aBb8r2)
        * [MicroOptimizaciones]
        * [Grafica Velocidad](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad-semana-8)
