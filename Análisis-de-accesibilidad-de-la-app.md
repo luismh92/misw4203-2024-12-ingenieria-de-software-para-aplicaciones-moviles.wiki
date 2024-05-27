@@ -30,6 +30,8 @@ Recomendaciones
 Descripciones más detalladas para imágenes:
 
 Mejorar la contentDescription de la imagen para proporcionar más contexto. Por ejemplo:
+
+``` python
 kotlin
 Copy code
 Image(
@@ -38,6 +40,8 @@ Image(
     modifier = Modifier.height(200.dp).fillMaxWidth(),
     contentScale = ContentScale.Crop
 )
+```
+
 Contraste de colores:
 
 Asegurarse de que el contraste de color entre el texto y el fondo cumpla con las pautas de accesibilidad, como las recomendaciones de la WCAG (Web Content Accessibility Guidelines). Esto podría incluir el uso de colores con mayor contraste si es necesario.
@@ -54,7 +58,7 @@ Incluir pruebas de accesibilidad automatizadas y manuales en el proceso de desar
 Código mejorado
 Incorporando algunas de las recomendaciones, el código podría ajustarse de la siguiente manera:
 
-///
+``` python
 kotlin
 
 @Composable
@@ -87,6 +91,6 @@ fun ArtistDetailScreen(artist: Artist, onDismissRequest: () -> Unit) {
         }
     )
 }
-///
+```
 
 Con estas mejoras, el código debería ser más accesible y proporcionar una mejor experiencia de usuario, especialmente para aquellos con discapacidades visuales.
