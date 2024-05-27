@@ -96,7 +96,7 @@ fun ArtistDetailScreen(artist: Artist, onDismissRequest: () -> Unit) {
 
 Con estas mejoras, el código debería ser más accesible y proporcionar una mejor experiencia de usuario, especialmente para aquellos con discapacidades visuales.
 
-App Scanner
+## App Scanner
 
 Luego de correr la aplicación nos sugiere cambios a nivel visual como se aprecia en la siguiente imagen
 
