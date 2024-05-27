@@ -53,7 +53,7 @@ Visión del Proyecto
        * [Resultado Perfilamiento]
        * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EakyQh-z84tOipoz2Pl2PEEBq2TF3MQukiCym4RTMusvWA?e=QnrLkh)
        * [reflexión de la estimación de la iteración 2]
-       * [Análisis de accesibilidad de la app]
+       * [Análisis de accesibilidad de la app](Análisis de accesibilidad de la app)
        
 
 -----------
