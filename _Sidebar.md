@@ -50,7 +50,7 @@ Visión del Proyecto
        * [MicroOptimizaciones]
        * [Grafica Velocidad](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad-semana-8)
        * [Estrategia de prueba](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Estrategia-de-pruebas-semana-8)
-       * [Resultado Perfilamiento]
+       * [Resultado Perfilamiento](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Resultado-perfilamiento-semana-8)
        * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EakyQh-z84tOipoz2Pl2PEEBq2TF3MQukiCym4RTMusvWA?e=QnrLkh)
        * [reflexión de la estimación de la iteración 2]
        * [Análisis de accesibilidad de la app](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/An%C3%A1lisis-de-accesibilidad-de-la-app)
