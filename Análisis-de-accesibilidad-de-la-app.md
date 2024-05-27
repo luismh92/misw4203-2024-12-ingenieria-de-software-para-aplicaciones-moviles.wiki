@@ -1,17 +1,18 @@
-Reporte del análisis de accesibilidad de la aplicación
-Grupo 12
+# Reporte del análisis de accesibilidad de la aplicación
+# Grupo 12
 
-Camilo Castro
-Luis Alberto Mendoza
-Camilo Peña
-Hernán Martínez
+
+* Camilo Castro
+* Luis Alberto Mendoza
+* Camilo Peña
+* Hernán Martínez
 
 
 
 
 Para este reporte, consideremos varios aspectos importantes que afectan la accesibilidad en una aplicación móvil, especialmente en términos de visualización de contenido y uso de interfaces. A continuación, se presentan los hallazgos y recomendaciones:
 
-Hallazgos
+## Hallazgos
 Compatibilidad con modo oscuro y claro:
 
 El uso de isSystemInDarkTheme() para determinar si el sistema está en modo oscuro es una buena práctica para asegurar que la interfaz se adapte a las preferencias del usuario.
@@ -26,8 +27,8 @@ Tamaño y espaciado de los componentes:
 
 El uso de padding y height para el espaciado entre elementos mejora la legibilidad y usabilidad del contenido.
 Sin embargo, se debe asegurar que los tamaños de texto sean suficientemente grandes y legibles, especialmente para usuarios con problemas de visión.
-Recomendaciones
-Descripciones más detalladas para imágenes:
+## Recomendaciones
+### Descripciones más detalladas para imágenes:
 
 Mejorar la contentDescription de la imagen para proporcionar más contexto. Por ejemplo:
 
@@ -42,16 +43,16 @@ Image(
 )
 ```
 
-Contraste de colores:
+### Contraste de colores:
 
 Asegurarse de que el contraste de color entre el texto y el fondo cumpla con las pautas de accesibilidad, como las recomendaciones de la WCAG (Web Content Accessibility Guidelines). Esto podría incluir el uso de colores con mayor contraste si es necesario.
-Tamaño de texto:
+### Tamaño de texto:
 
 Verificar que los tamaños de texto sean suficientemente grandes y ajustables. Se podría utilizar TextStyle y configuraciones dinámicas para permitir ajustes según las necesidades del usuario.
 Manejo de errores y mensajes de alerta:
 
 Incluir mensajes de error accesibles y claros para acciones que podrían fallar o necesitar confirmación, asegurando que sean legibles y comprensibles para todos los usuarios.
-Accesibilidad general:
+### Accesibilidad general:
 
 Probar la aplicación con herramientas de accesibilidad, como lectores de pantalla, para asegurarse de que todos los elementos de la interfaz son accesibles y navegables.
 Incluir pruebas de accesibilidad automatizadas y manuales en el proceso de desarrollo para identificar y solucionar problemas.
