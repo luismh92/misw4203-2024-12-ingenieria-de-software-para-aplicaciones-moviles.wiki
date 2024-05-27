@@ -53,7 +53,7 @@ Visión del Proyecto
        * [Estrategia de prueba](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Estrategia-de-pruebas-semana-8)
        * [Resultado Perfilamiento](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Resultado-perfilamiento-semana-8)
        * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EakyQh-z84tOipoz2Pl2PEEBq2TF3MQukiCym4RTMusvWA?e=QnrLkh)
-       * [reflexión de la estimación de la iteración 2]
+       * [reflexión de la estimación de la iteración 2]()
        * [Análisis de accesibilidad de la app](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/An%C3%A1lisis-de-accesibilidad-de-la-app)
        * [Resultados de pruebas - video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EapGS6TxCYJPjxCk1S5nX3wBceMhq0RXL1t879oMNEJ5Vg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=psT2Rh)
        * [Resultados de pruebas - documento](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EUJcxIdDEatPtbKRqlo1ygsBNP9lqpnJuljX0IBbaB0uNg?e=iTAto0)
