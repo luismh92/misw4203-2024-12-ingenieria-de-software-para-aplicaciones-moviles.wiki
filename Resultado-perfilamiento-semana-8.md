@@ -1,0 +1,3 @@
+A continuación se muestra los resultados del perfilamiento de la aplicación, donde se observa el rendimiento de la aplicación se ve que se encuentra bien renderizada la aplicación, se optimizó la aplicación dejando tiempos entre 40Ms y 116Ms, en el siguiente video se muestra como corre la aplicación con el profile que muestra la velocidad.
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/l_mendozah_uniandes_edu_co/EUOn3k5jPoBNphWl7NsweGcBmGiF2jgMw_NjrA-Pb_rNCw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EwJpCQ
