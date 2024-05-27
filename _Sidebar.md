@@ -48,7 +48,7 @@ Visión del Proyecto
     * Semana 8
        * [Video reunión semana 8]
        * [MicroOptimizaciones]
-       * [Grafica Velocidad]
+       * [Grafica Velocidad](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad-semana-8)
        * [Estrategia de prueba](https://github.com/luismh92/misw4203-2024-12-ingenieria-de-software-para-aplicaciones-moviles/wiki/Estrategia-de-pruebas-semana-8)
        * [Resultado Perfilamiento]
        * [Diagrama de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/l_mendozah_uniandes_edu_co/EakyQh-z84tOipoz2Pl2PEEBq2TF3MQukiCym4RTMusvWA?e=QnrLkh)
